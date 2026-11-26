@@ -1,0 +1,6 @@
+{
+  "name": "Vanguard Zone",
+  "description": "3D tactical battle royale shooter featuring PBR graphics, four distinct firearms, shrinking safe zone, supply drops, and intelligent AI combatants.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
